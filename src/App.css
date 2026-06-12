@@ -1,0 +1,7 @@
+.swiper-button-next {
+    margin-right: 100px;
+}
+
+.swiper-button-prev {
+    transform: translateX(80px);
+}
